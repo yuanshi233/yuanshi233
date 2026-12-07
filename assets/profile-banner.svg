@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
-  <title id="title">yuanshi233 · Systems Engineering</title>
+  <title id="title">yuanshi · Systems Engineering</title>
   <desc id="desc">Dark banner with an animated out-of-order processor pipeline. Rust infrastructure, self-hosted software, Linux devices and CPU design.</desc>
   <style>
     .sig{animation:pulse 3.2s ease-in-out infinite}
