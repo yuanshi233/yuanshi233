@@ -205,7 +205,7 @@ Aster 服务共用的 **Rust 运行时**。负责组件注册、健康检查、�
 <img src="https://img.shields.io/badge/Amazon_S3-12302A?style=for-the-badge&logo=amazons3&logoColor=A2ECD5" alt="S3" />
 </details>
 
-<details>
+<details open>
 <summary><b>界面与协议</b></summary>
 <br />
 <img src="https://img.shields.io/badge/TypeScript-12302A?style=for-the-badge&logo=typescript&logoColor=A2ECD5" alt="TypeScript" />
@@ -214,7 +214,7 @@ Aster 服务共用的 **Rust 运行时**。负责组件注册、健康检查、�
 <img src="https://img.shields.io/badge/WOPI-12302A?style=for-the-badge" alt="WOPI" />
 </details>
 
-<details>
+<details open>
 <summary><b>设备与交付</b></summary>
 <br />
 <img src="https://img.shields.io/badge/Debian-12302A?style=for-the-badge&logo=debian&logoColor=A2ECD5" alt="Debian" />
@@ -225,7 +225,7 @@ Aster 服务共用的 **Rust 运行时**。负责组件注册、健康检查、�
 <img src="https://img.shields.io/badge/GitHub_Actions-12302A?style=for-the-badge&logo=githubactions&logoColor=A2ECD5" alt="GitHub Actions" />
 </details>
 
-<details>
+<details open> 
 <summary><b>体系结构与验证</b></summary>
 <br />
 <img src="https://img.shields.io/badge/Logisim_Evolution-12302A?style=for-the-badge" alt="Logisim Evolution" />
