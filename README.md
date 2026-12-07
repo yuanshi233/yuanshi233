@@ -76,7 +76,7 @@
 
 ## GitHub 数据
 
-[查看 GitHub 贡献与近期活动](https://github.com/yuanshi233?tab=overview#js-contribution-activity)
+[查看 GitHub 贡献与近期活动](https://github.com/yuanshi233?tab=overview)
 
 ---
 
