@@ -1,87 +1,54 @@
 <p align="center">
-  <img src="./assets/profile-banner.svg" alt="YUANSHI — Engineering systems that work in the real world" width="100%" />
+  <img src="./assets/profile-banner.svg" width="100%" alt="yuanshi233 · Systems Engineering · Rust, Linux and Computer Architecture" />
 </p>
 
-<p align="center">
-  <strong>系统工程 · Rust 基础设施 · Linux 实作 · 计算机体系结构</strong>
-  <br />
-  <sub>Building useful systems, from low-level details to deployable software.</sub>
-</p>
+# 你好，我是 yuanshi
 
-<p align="center">
-  <a href="https://github.com/yuanshi233?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore-243447?style=flat-square&logo=github&logoColor=white" alt="Repositories" /></a>
-  <a href="https://github.com/yuanshi233?tab=stars"><img src="https://img.shields.io/badge/Stars-Discover-243447?style=flat-square&logo=githubsponsors&logoColor=white" alt="Stars" /></a>
-  <a href="https://github.com/yuanshi233/Linux-Printer-SCX-4521F"><img src="https://img.shields.io/badge/Current%20focus-Linux%20Printing-0F766E?style=flat-square&logo=linux&logoColor=white" alt="Current focus" /></a>
-</p>
+我做 **Rust 基础设施、自托管软件和 Linux 设备集成**，也用 Logisim 做处理器设计。从服务的启动与退出，到文件上传中断后的恢复，再到 CPU 的顺序提交，我喜欢把系统的关键行为做成可以复现和验证的结果。
 
----
-
-## 你好，我是 yuanshi 👋
-
-我喜欢把复杂的技术问题拆成可验证、可维护、能真正运行的工程。关注的方向主要是 **系统软件、Rust 后端与基础设施、Linux 设备集成，以及计算机体系结构**。
-
-目前主要在做：
-
-- **Rust 基础设施**：运行时组件、服务生命周期、存储与后台任务。
-- **自托管软件**：文件服务、存储后端、WebDAV / WOPI 与运维工具。
-- **Linux 实机工程**：在 ARM 设备上打通打印、扫描、网络发现和自动化验收。
-- **计算机体系结构**：从指令集到乱序执行、寄存器重命名和顺序提交。
+[公开仓库](https://github.com/yuanshi233?tab=repositories) · [收藏项目](https://github.com/yuanshi233?tab=stars)
 
 ## 精选项目
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/yuanshi233/AsterForge">AsterForge</a></h3>
-      <p>面向 Aster 服务体系的 Rust 共享运行时与基础设施内核。</p>
-      <p><sub>Runtime · Lifecycle · Database · Tasks · Observability</sub></p>
-      <a href="https://forge.docs.astercosm.com/">Documentation ↗</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/yuanshi233/AsterDrive">AsterDrive</a></h3>
-      <p>Rust + React 自托管文件服务，聚焦可靠上传、存储策略、团队空间和互操作能力。</p>
-      <p><sub>Rust · React · Storage · WebDAV · WOPI</sub></p>
-      <a href="https://drive.astercosm.com/">Documentation ↗</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/yuanshi233/Linux-Printer-SCX-4521F">Linux Printer · SCX-4521F</a></h3>
-      <p>基于 Debian / Armbian 的 ARM 网络打印与扫描服务器，围绕真实设备验证 CUPS、SANE、AirSane 和 Avahi。</p>
-      <p><sub>Linux · ARMv7 · CUPS · SANE · IPP · mDNS</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/yuanshi233/Superscalar16">Superscalar16</a></h3>
-      <p>使用 Logisim Evolution 实现的 16 位乱序超标量处理器，包含寄存器重命名、ROB、保留站和双 CDB。</p>
-      <p><sub>Computer Architecture · CPU · Logisim Evolution</sub></p>
-    </td>
-  </tr>
-</table>
+### Linux Printer · SCX-4521F
 
-## 技术栈 / Technologies
+把一台 **ARMv7 玩客云**和 USB 多功能打印机接到局域网。打印用 CUPS 和 IPP，扫描用 SANE 和 AirSane，服务发现用 Avahi。设备可在无人值守时启动自检并保留报告。
 
-<p>
-  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=111111" alt="Linux" />
-  <img src="https://img.shields.io/badge/Debian-A81D33?style=flat-square&logo=debian&logoColor=white" alt="Debian" />
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-</p>
+**真机记录** · Windows 和 WSL 已通过直连 IPP 实际出纸，Windows 已通过 eSCL 取到平板扫描图，两页 ADF 扫描已合并为 PDF。手机端发现与出纸仍待实测。
 
-*以上代表在个人项目中使用或研究过的技术，不是熟练度排名。*
+[源码与部署说明](https://github.com/yuanshi233/Linux-Printer-SCX-4521F) · [真机验收清单](https://github.com/yuanshi233/Linux-Printer-SCX-4521F/blob/main/docs/acceptance-checklist.md)
 
-## GitHub 数据
+### Superscalar16
 
-[查看 GitHub 贡献与近期活动](https://github.com/yuanshi233?tab=overview)
+在 **Logisim Evolution** 里构建的 16 位乱序超标量处理器。实现双取指、寄存器重命名、保留站、分布式 ROB 和双 CDB。
 
----
+**可运行电路** · 指令可以乱序执行，结果按全局序列号提交。处理器在分支预测失败后恢复寄存器映射，Load 可从更早的待提交 Store 转发数据。主电路带演示程序和状态输出。
 
-<p align="center">
-  <sub>Build carefully. Verify on real systems. Keep learning.</sub>
-  <br />
-  <sub>欢迎交流工程实践、基础设施设计与开源协作。</sub>
-</p>
+[源码与仿真说明](https://github.com/yuanshi233/Superscalar16) · [Logisim 电路](https://github.com/yuanshi233/Superscalar16/blob/master/Superscalar16_impl.circ)
+
+## Aster 基础设施
+
+### AsterForge <sub>· 公开 Fork</sub>
+
+Aster 服务共用的 **Rust 运行时**。覆盖组件注册、健康检查、配置重载和关停顺序，也提供定时任务、运行时租约、邮件发件箱和审计日志等可复用组件。产品仓库负责自己的业务规则和 API。
+
+[GitHub 仓库](https://github.com/yuanshi233/AsterForge) · [运行时与 Crate 文档](https://forge.docs.astercosm.com/)
+
+### AsterDrive <sub>· 公开 Fork</sub>
+
+**Rust + React 自托管文件服务**，支持个人与团队空间、本地文件系统、S3 兼容存储和远端节点。上传可按文件大小和存储策略走直传、可续传分片、预签名或对象存储多段上传。
+
+**部署与互操作** · SQLite 开箱可用，也支持 PostgreSQL 和 MySQL。WebDAV 可限制账户可访问的根目录，WOPI 可接入外部 Office 编辑服务。
+
+[GitHub 仓库](https://github.com/yuanshi233/AsterDrive) · [部署与产品文档](https://drive.astercosm.com/)
+
+## 工程工作流
+
+[**yuanshi233-config**](https://github.com/yuanshi233/yuanshi233-config) 是我的个人 Agent 配置。工程契约和执行流程集中维护，脚本负责安装、校验和同步 Codex 与 Claude Code 的加载入口。[阅读工程工作流](https://github.com/yuanshi233/yuanshi233-config/blob/main/engineering-workflow.md)
+
+| 场景 | 项目里使用的工具 |
+| --- | --- |
+| 服务端与存储 | Rust、SQLite、PostgreSQL、MySQL、S3 |
+| 界面与协议 | TypeScript、React、WebDAV、WOPI |
+| 设备与交付 | Debian / Armbian、CUPS、SANE、Docker、GitHub Actions |
+| 体系结构与验证 | Logisim Evolution、Python、Java |

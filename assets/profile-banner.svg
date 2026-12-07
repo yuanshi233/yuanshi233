@@ -1,49 +1,60 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
-  <title id="title">YUANSHI — Engineering systems that work in the real world</title>
-  <desc id="desc">A dark navy technology banner with a teal and blue gradient, subtle grid, and abstract system connection lines.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="352" viewBox="0 0 1120 352" role="img" aria-labelledby="title desc">
+  <title id="title">yuanshi233 · Systems Engineering</title>
+  <desc id="desc">A dark banner with mint circuitry inspired by a processor pipeline. Rust infrastructure, Linux systems and computer architecture.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#080F1D"/>
-      <stop offset="0.55" stop-color="#111F32"/>
-      <stop offset="1" stop-color="#0B2D35"/>
+    <linearGradient id="surface" x2="1" y2="1">
+      <stop stop-color="#101D22"/>
+      <stop offset="1" stop-color="#0B1419"/>
     </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#60A5FA"/>
-      <stop offset="1" stop-color="#5EEAD4"/>
-    </linearGradient>
-    <radialGradient id="glow" cx="80%" cy="50%" r="60%">
-      <stop offset="0" stop-color="#0F766E" stop-opacity="0.30"/>
-      <stop offset="1" stop-color="#0F766E" stop-opacity="0"/>
+    <radialGradient id="light" cx="78%" cy="42%" r="55%">
+      <stop stop-color="#1D4841" stop-opacity=".65"/>
+      <stop offset="1" stop-color="#101D22" stop-opacity="0"/>
     </radialGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M40 0H0V40" fill="none" stroke="#8FB7C8" stroke-opacity="0.08" stroke-width="1"/>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M0 24V0H24" fill="none" stroke="#97C8B9" stroke-opacity=".12"/>
     </pattern>
+    <linearGradient id="grid-fade">
+      <stop offset=".42" stop-color="white" stop-opacity="0"/>
+      <stop offset=".76" stop-color="white" stop-opacity=".65"/>
+      <stop offset="1" stop-color="white"/>
+    </linearGradient>
+    <mask id="fade"><rect width="1120" height="352" fill="url(#grid-fade)"/></mask>
+    <clipPath id="frame"><rect width="1120" height="352" rx="18"/></clipPath>
   </defs>
-  <rect width="1200" height="320" rx="22" fill="url(#bg)"/>
-  <rect width="1200" height="320" rx="22" fill="url(#glow)"/>
-  <rect width="1200" height="320" rx="22" fill="url(#grid)"/>
-  <g fill="none" stroke="url(#accent)" stroke-opacity="0.45" stroke-width="1.5">
-    <path d="M820 56h120l38 38h130"/>
-    <path d="M880 142h100l38-38h92"/>
-    <path d="M790 248h170l40-40h110"/>
-    <path d="M1032 56v40m-16-20h32"/>
-    <path d="M1110 172h-76l-34 34"/>
+
+  <g clip-path="url(#frame)">
+    <rect width="1120" height="352" fill="url(#surface)"/>
+    <rect width="1120" height="352" fill="url(#light)"/>
+    <rect width="1120" height="352" fill="url(#grid)" mask="url(#fade)"/>
+    <path d="M0 280H1120" stroke="#97C8B9" stroke-opacity=".25"/>
+    <path d="M50 280h92" stroke="#91E7CB" stroke-width="2"/>
   </g>
-  <g fill="#5EEAD4" fill-opacity="0.8">
-    <circle cx="820" cy="56" r="3"/><circle cx="1108" cy="94" r="3"/>
-    <circle cx="880" cy="142" r="3"/><circle cx="1110" cy="248" r="3"/>
-    <circle cx="790" cy="248" r="3"/><circle cx="1032" cy="56" r="3"/>
+  <rect x=".5" y=".5" width="1119" height="351" rx="17.5" fill="none" stroke="#5C847B" stroke-opacity=".5"/>
+
+  <g font-family="Consolas, Liberation Mono, monospace">
+    <text x="52" y="80" fill="#A2ECD5" font-size="20" letter-spacing="3">SYSTEMS ENGINEERING</text>
+    <text x="52" y="324" fill="#C1D7D2" font-size="23" letter-spacing="1.7">RUST  /  LINUX  /  COMPUTER ARCHITECTURE</text>
+    <g fill="#ABCCC4" font-size="14" letter-spacing="2" text-anchor="middle">
+      <text x="696" y="234">FETCH</text>
+      <text x="840" y="234">EXECUTE</text>
+      <text x="1008" y="234">RETIRE</text>
+    </g>
   </g>
-  <g transform="translate(850 78)" fill="none" stroke="#9ECBD2" stroke-opacity="0.18" stroke-width="1.2">
-    <rect x="0" y="0" width="250" height="150" rx="14"/>
-    <rect x="18" y="18" width="92" height="46" rx="7"/>
-    <rect x="140" y="18" width="92" height="46" rx="7"/>
-    <rect x="18" y="86" width="214" height="44" rx="7"/>
-    <path d="M110 41h30M64 64v22m122-22v22M64 86h122"/>
+  <text x="48" y="203" fill="#F4F9F7" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="116" letter-spacing="-4">yuanshi<tspan fill="#A2ECD5">233</tspan></text>
+
+  <g fill="none" stroke="#97DBC5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M643 129h30m-30 32h30m46-32h43l22-32h26m-91 48h91m-91 16h43l22 32h26m60-96h32l32 48h50m-114 0h114m-114 48h32l32-48" stroke-opacity=".62"/>
+    <path d="M1032 145h35m-7-6 7 6-7 6" stroke="#B9F7E2"/>
+    <rect x="673" y="110" width="46" height="70" rx="5" fill="#132721"/>
+    <path d="M686 130h20m-20 15h20m-20 15h20" stroke-opacity=".7"/>
+    <rect x="810" y="84" width="60" height="26" rx="4" fill="#142922"/>
+    <rect x="810" y="132" width="60" height="26" rx="4" fill="#142922"/>
+    <rect x="810" y="180" width="60" height="26" rx="4" fill="#142922"/>
+    <path d="M831 97h18m-18 48h18m-18 48h18" stroke-opacity=".75"/>
+    <rect x="984" y="121" width="48" height="48" rx="5" fill="#1A382E"/>
+    <path d="m999 145 6 6 13-13" stroke="#B9F7E2" stroke-width="2"/>
   </g>
-  <path d="M72 244h190" stroke="url(#accent)" stroke-width="3" stroke-linecap="round"/>
-  <text x="72" y="145" fill="#F2F7FB" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="76" font-weight="700" letter-spacing="5">YUANSHI</text>
-  <text x="76" y="190" fill="#B9CED8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="19" font-weight="500" letter-spacing="2.2">ENGINEERING SYSTEMS THAT WORK IN THE REAL WORLD</text>
-  <text x="76" y="278" fill="#6EE7D0" font-family="JetBrains Mono,Consolas,monospace" font-size="14" letter-spacing="2">RUST  /  LINUX  /  SYSTEMS  /  ARCHITECTURE</text>
-  <text x="1115" y="280" fill="#B9CED8" fill-opacity="0.6" font-family="JetBrains Mono,Consolas,monospace" font-size="12" text-anchor="end">BUILD · TEST · VERIFY</text>
+  <g fill="#A2ECD5">
+    <circle cx="643" cy="129" r="3"/><circle cx="643" cy="161" r="3"/><circle cx="934" cy="145" r="3"/>
+  </g>
 </svg>
